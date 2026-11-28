@@ -16,7 +16,10 @@ export const login = createAsyncThunk(
     try {
       return await loginUser(credentials);
     } catch (error) {
-      return rejectWithValue(error.response?.data?.message || error.message);
+      return rejectWithValue(
+        error.response?.data?.error ||
+          "Invalid email or password. Please try again.",
+      );
     }
   },
 );

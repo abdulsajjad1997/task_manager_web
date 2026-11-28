@@ -34,7 +34,7 @@ export default function LoginPage() {
 
       router.push("/dashboard");
     } catch (error) {
-      console.error("Login failed:", error);
+      console.error("Login failed:", error.response?.data || error.message);
     }
   };
 
