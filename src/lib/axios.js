@@ -6,8 +6,14 @@ export const setAuthTokenGetter = (getter) => {
   getAuthToken = getter;
 };
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL;
+
+if (!API_URL) {
+  throw new Error("NEXT_PUBLIC_API_URL is not configured");
+}
+
 const api = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL || "/",
+  baseURL: API_URL,
   headers: {
     "Content-Type": "application/json",
   },
