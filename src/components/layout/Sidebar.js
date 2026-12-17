@@ -29,9 +29,9 @@ const menuItems = [
     key: "board",
   },
   {
-    label: "All ",
+    label: "All Task ",
     icon: ListTodo,
-    key: "all",
+    key: "alltask",
   },
   {
     label: "Completed",
