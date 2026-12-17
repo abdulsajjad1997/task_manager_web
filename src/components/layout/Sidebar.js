@@ -97,7 +97,7 @@ export default function Sidebar({ isOpen, onClose, activeMenu, onNavigate }) {
             </div>
 
             <h1 className="text-2xl font-bold tracking-tight text-white">
-              TaskFlow
+              TaskFlow Auto
             </h1>
           </div>
 
