@@ -29,9 +29,9 @@ const menuItems = [
     key: "board",
   },
   {
-    label: "All Tasks",
+    label: "All ",
     icon: ListTodo,
-    key: "allTasks",
+    key: "all",
   },
   {
     label: "Completed",
@@ -97,7 +97,7 @@ export default function Sidebar({ isOpen, onClose, activeMenu, onNavigate }) {
             </div>
 
             <h1 className="text-2xl font-bold tracking-tight text-white">
-              TaskFlow Auto
+              TaskFlow
             </h1>
           </div>
 
